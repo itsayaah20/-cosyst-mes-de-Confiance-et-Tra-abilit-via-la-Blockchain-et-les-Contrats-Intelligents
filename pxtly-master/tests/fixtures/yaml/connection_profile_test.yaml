@@ -1,0 +1,14 @@
+﻿name: test-network
+version: 1.0.0
+client:
+  organization: BANK01
+organizations:
+  BANK01:
+    mspid: BANK01MSP
+    peers:
+      - peer0.bank01.finance-trust.com
+peers:
+  peer0.bank01.finance-trust.com:
+    url: grpc://localhost:7051
+  peer0.reg01-regulateur.finance-trust.com:
+    url: grpc://localhost:7091
